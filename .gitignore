@@ -1,0 +1,26 @@
+# 私有续作文件和原始试音只留在本地
+/原声留存/
+*.private
+*.dat
+/tools/sound_receive.py
+
+# 浏览器混音、试排与视频中间文件。保留正式证据、缩略图表与交付文件。
+/checks/mix/
+/checks/desk/
+/checks/second/
+/checks/*-probe.html
+/checks/*-test.html
+/checks/reel/*.html
+/checks/reel/*.wav
+/checks/reel/*.mp4
+/checks/reel/*.jpg
+/checks/finalshots/[0-9]-*.jpg
+/checks/rebuild-*/
+/checks/play-preview-*
+/checks/actor-*.png
+/checks/fx-*.jpg
+
+node_modules/
+__pycache__/
+*.zip
+*.mp4

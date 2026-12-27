@@ -1,0 +1,203 @@
+{
+ "sha": "b1e2284e5479512aa8347899282cdcb4b23480253c13b26a0ed9e7c869048280",
+ "raw": "checks/mix/scene-b1e2284e.raw",
+ "FPS": 24,
+ "filmset": [
+  {
+   "id": "night",
+   "start": 0.38,
+   "frames": 86,
+   "who": "章",
+   "subtitle": "一九三六年冬　·　沪西夜校"
+  },
+  {
+   "id": "z-wait",
+   "start": 8.642000000000001,
+   "frames": 122,
+   "who": "阿珍",
+   "subtitle": "唐先生，明晚我要替班，迟半堂，还收不收我？"
+  },
+  {
+   "id": "t-seat",
+   "start": 13.786666666666667,
+   "frames": 94,
+   "who": "唐慧",
+   "subtitle": "怎么不收？你不来，我写给谁看？"
+  },
+  {
+   "id": "s-close",
+   "start": 48.26666666666667,
+   "frames": 97,
+   "who": "沈印生",
+   "subtitle": "中间那个字，我也不认得。"
+  },
+  {
+   "id": "t-read",
+   "start": 52.577666666666666,
+   "frames": 65,
+   "who": "唐慧",
+   "subtitle": "我爱你。"
+  },
+  {
+   "id": "bank",
+   "start": 60.719333333333324,
+   "frames": 75,
+   "who": "章",
+   "subtitle": "一九三七年十月　·　苏州河"
+  },
+  {
+   "id": "whom",
+   "start": 63.929333333333325,
+   "frames": 84,
+   "who": "唐慧",
+   "subtitle": "你呢？你家谁在里头？"
+  },
+  {
+   "id": "z-stranger",
+   "start": 67.48433333333332,
+   "frames": 101,
+   "who": "阿珍",
+   "subtitle": "我家里？我家里没人在那幢楼里。"
+  },
+  {
+   "id": "t-chalk",
+   "start": 80.28033333333335,
+   "frames": 91,
+   "who": "唐慧",
+   "subtitle": "喊不应的。阿珍，把黑板抬过来！"
+  },
+  {
+   "id": "z-picture",
+   "start": 87.54966666666667,
+   "frames": 107,
+   "who": "阿珍",
+   "subtitle": "万一他们也不认字呢？咱们画给他们看！"
+  },
+  {
+   "id": "down",
+   "start": 100.87,
+   "frames": 63,
+   "who": "",
+   "subtitle": ""
+  },
+  {
+   "id": "z-down",
+   "start": 103.543,
+   "frames": 69,
+   "who": "阿珍",
+   "subtitle": "低头！快趴下！"
+  },
+  {
+   "id": "raise",
+   "start": 108.99000000000001,
+   "frames": 140,
+   "who": "",
+   "subtitle": ""
+  },
+  {
+   "id": "m-line",
+   "start": 124.93333333333334,
+   "frames": 86,
+   "who": "周满福",
+   "subtitle": "这我认得。是张图。"
+  },
+  {
+   "id": "s-look",
+   "start": 131.48999999999998,
+   "frames": 82,
+   "who": "沈印生",
+   "subtitle": "你看，黑板右下角。"
+  },
+  {
+   "id": "medics",
+   "start": 149.836,
+   "frames": 121,
+   "who": "",
+   "subtitle": ""
+  },
+  {
+   "id": "s-tired",
+   "start": 184.36666666666665,
+   "frames": 95,
+   "who": "沈印生",
+   "subtitle": "她那只胳膊，梳个头都得歇两回。"
+  },
+  {
+   "id": "flag",
+   "start": 232.11666666666667,
+   "frames": 164,
+   "who": "",
+   "subtitle": ""
+  },
+  {
+   "id": "z-morning",
+   "start": 239.02266666666668,
+   "frames": 91,
+   "who": "阿珍",
+   "subtitle": "唐先生，你看，咱们的国旗！"
+  },
+  {
+   "id": "t-flag",
+   "start": 249.01333333333332,
+   "frames": 105,
+   "who": "唐慧",
+   "subtitle": "来，你站我这儿。看得见吗？"
+  },
+  {
+   "id": "shoes",
+   "start": 279.4273333333333,
+   "frames": 44,
+   "who": "",
+   "subtitle": ""
+  },
+  {
+   "id": "m-shake",
+   "start": 285.7663333333333,
+   "frames": 108,
+   "who": "周满福",
+   "subtitle": "我一闭眼，就听见我娘喊我收衣裳。"
+  },
+  {
+   "id": "fall",
+   "start": 298.5986666666667,
+   "frames": 63,
+   "who": "",
+   "subtitle": ""
+  },
+  {
+   "id": "m-hand",
+   "start": 302.27066666666667,
+   "frames": 85,
+   "who": "周满福",
+   "subtitle": "抓住我！这回你看我的脚！"
+  },
+  {
+   "id": "visit",
+   "start": 317.69399999999996,
+   "frames": 79,
+   "who": "章",
+   "subtitle": "一九三九年秋　·　胶州路"
+  },
+  {
+   "id": "z-late",
+   "start": 350.55600000000004,
+   "frames": 87,
+   "who": "阿珍",
+   "subtitle": "迟了半堂，收不收我？"
+  },
+  {
+   "id": "m-welcome",
+   "start": 354.231,
+   "frames": 89,
+   "who": "周满福",
+   "subtitle": "收。末一排还空着呢。"
+  },
+  {
+   "id": "title",
+   "start": 375.22333333333336,
+   "frames": 110,
+   "who": "标题",
+   "subtitle": "隔河有声"
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "t-seat": {
+  "line": "怎么不收？你不来，我写给谁看？",
+  "take": "tang",
+  "start": 0.475,
+  "duration": 3.45
+ },
+ "t-read": {
+  "line": "我爱你。",
+  "take": "tang",
+  "start": 4.775,
+  "duration": 1.98
+ },
+ "t-chalk": {
+  "line": "喊不应的。阿珍，把黑板抬过来！",
+  "take": "tang",
+  "start": 7.615,
+  "duration": 3.31
+ },
+ "t-flag": {
+  "line": "来，你站我这儿。看得见吗？",
+  "take": "tang",
+  "start": 20.005,
+  "duration": 3.69
+ },
+ "t-smoke": {
+  "line": "你不是去买烟了吗？",
+  "take": "tang",
+  "start": 24.25,
+  "duration": 3.315
+ },
+ "t-bye": {
+  "line": "你倒让我送送你呀。",
+  "take": "tang",
+  "start": 28.425,
+  "duration": 3.07
+ },
+ "t-end": {
+  "line": "这一回，看清了。",
+  "take": "tang",
+  "start": 35.775,
+  "duration": 2.71
+ },
+ "s-close": {
+  "line": "中间那个字，我也不认得。",
+  "take": "shen",
+  "start": 5.375,
+  "duration": 3.72
+ },
+ "s-look": {
+  "line": "你看，黑板右下角。",
+  "take": "shen",
+  "start": 10.005,
+  "duration": 2.92
+ },
+ "s-tired": {
+  "line": "她那只胳膊，梳个头都得歇两回。",
+  "take": "shen",
+  "start": 13.895,
+  "duration": 3.31
+ },
+ "s-leave": {
+  "line": "站到天快亮。怕一上楼就走不了。",
+  "take": "shen",
+  "start": 24.175,
+  "duration": 3.35
+ },
+ "s-ask": {
+  "line": "末一排。看得清吗？",
+  "take": "shen",
+  "start": 32.565,
+  "duration": 2.86
+ },
+ "z-wait": {
+  "line": "唐先生，明晚我要替班，迟半堂，还收不收我？",
+  "take": "zhen",
+  "start": 0.485,
+  "duration": 4.67
+ },
+ "z-word": {
+  "line": "中间这一个，你轻点儿念。",
+  "take": "zhen",
+  "start": 5.985,
+  "duration": 3.68
+ },
+ "z-edge": {
+  "line": "那我手挪一挪。差点给我挡住了。",
+  "take": "zhen",
+  "start": 19.835,
+  "duration": 3.26
+ },
+ "z-down": {
+  "line": "低头！快趴下！",
+  "take": "zhen",
+  "start": 24.025,
+  "duration": 2.44
+ },
+ "z-morning": {
+  "line": "唐先生，你看，咱们的国旗！",
+  "take": "zhen",
+  "start": 27.295,
+  "duration": 3.39
+ },
+ "z-china": {
+  "line": "中国，我爱你。",
+  "take": "zhen",
+  "start": 31.405,
+  "duration": 3.57
+ },
+ "z-late": {
+  "line": "迟了半堂，收不收我？",
+  "take": "zhen",
+  "start": 35.865,
+  "duration": 3.14
+ },
+ "z-stranger": {
+  "line": "我家里？我家里没人在那幢楼里。",
+  "take": "zhenr",
+  "start": 0.385,
+  "duration": 3.7
+ },
+ "z-picture": {
+  "line": "万一他们也不认字呢？咱们画给他们看！",
+  "take": "zhenr",
+  "start": 4.865,
+  "duration": 3.89
+ },
+ "m-line": {
+  "line": "这我认得。是张图。",
+  "take": "manfu",
+  "start": 4.575,
+  "duration": 2.99
+ },
+ "m-ma": {
+  "line": "哪儿呀。我来了，她才学的。",
+  "take": "manfu",
+  "start": 17.025,
+  "duration": 3.99
+ },
+ "m-shake": {
+  "line": "我一闭眼，就听见我娘喊我收衣裳。",
+  "take": "manfu",
+  "start": 27.275,
+  "duration": 3.9
+ },
+ "m-welcome": {
+  "line": "收。末一排还空着呢。",
+  "take": "manfu",
+  "start": 35.885,
+  "duration": 3.25
+ },
+ "m-hand": {
+  "line": "抓住我！这回你看我的脚！",
+  "take": "manfur",
+  "start": 17.915,
+  "duration": 2.99
+ },
+ "quay": {
+  "line": "",
+  "take": "quay",
+  "start": 0.68,
+  "duration": 9.7
+ }
+}

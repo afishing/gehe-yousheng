@@ -36,7 +36,7 @@ def select():
     for key in get('src/lines.json'):
         need(re.fullmatch('[a-z-]+',key),key)
         take('src/audio/'+key+'.mp3')
-    for n in ('archive.py','build.cjs','probe.js','prepare_sound.py','cues.json','blind.cjs','theme.cjs','mix.cjs','play.cjs','cases.cjs','contact.cjs','scenes.cjs','reel.cjs','reel_audio.py'):
+    for n in ('archive.py','build.cjs','slots.js','probe.js','prepare_sound.py','cues.json','blind.cjs','theme.cjs','mix.cjs','play.cjs','cases.cjs','contact.cjs','scenes.cjs','reel.cjs','reel_audio.py'):
         take('tools/'+n)
     for n in ('遮词审读.md','theme.json','mix-check.json','cases.json','actor-stance.cjs','actor-verify.cjs','finalshots/summary.json','reel/edl.json','reel/media.json'):
         take('checks/'+n)

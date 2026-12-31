@@ -53,7 +53,7 @@ function menu(){
  if(save)button(m,'继续故事',()=>load(save.cp,save.d))
  button(m,save?'重新开始':'开始故事',()=>{if(!save)load(0,{});else panel('new','隔河有声','重新开始？','<p>会替换上一次的章节进度和黑板笔迹。</p>',[['从夜校开始',()=>load(0,{})],['返回',hidePanel]])})
  button(m,finished?'章节回看':'选章试玩',chapters)
- button(m,'操作与设置',prefs);button(m,'史实与创作',history)
+ /*SLOTS*/button(m,'操作与设置',prefs);button(m,'史实与创作',history)
 }
 function chapters(){
  const hint=finished?'重走时沿用上次通关的选择和黑板笔迹。':'前面的选择未经历时，先借用一枚屋顶暗号和默认路线。第七章包含结局。'
@@ -352,7 +352,7 @@ view.onpointermove=e=>{if(document.pointerLockElement!==view&&drag?.id===e.point
 window.addEventListener('pointerup',e=>{if(e.pointerId===drag?.id)drag=null;if(e.button===0)mouse.fire=false;if(e.button===2)aim=false})
 document.addEventListener('pointerlockchange',()=>{if(!document.pointerLockElement&&unlockRequested){unlockRequested=false;return}if(!document.pointerLockElement&&playing()&&!paused&&!activePanel&&document.hasFocus())pause()})
 function esc(){
- if(activePanel==='previewEnd')menu();else if(activePanel==='pause')resume();else if(['prefs','history','chapters','new','log'].includes(activePanel))back();else if(!activePanel)pause()
+ if(activePanel==='previewEnd')menu();else if(activePanel==='pause')resume();else if(['prefs','history','chapters','new','log'/*SLOT_BACK*/].includes(activePanel))back();else if(!activePanel)pause()
 }
 document.addEventListener('keydown',e=>{
  const k=e.code

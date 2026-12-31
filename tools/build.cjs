@@ -26,5 +26,30 @@ function build(probe=false){
 }
 module.exports=build
 if(require.main===module){
- let f='隔河有声_第二版_双击开始.html',html=build();fs.writeFileSync(f,html);console.log(f,Buffer.byteLength(html),require('node:crypto').createHash('sha256').update(html).digest('hex'))
+ const args=process.argv.slice(2)
+ if(args.length>1 || (args.length===1 && args[0]!=='--check')){
+  console.error('用法：node tools/build.cjs [--check]')
+  process.exitCode=2
+ }else{
+  const file='隔河有声_第二版_双击开始.html'
+  const html=Buffer.from(build(),'utf8')
+  const sha=data=>require('node:crypto').createHash('sha256').update(data).digest('hex')
+  if(args[0]==='--check'){
+   if(!fs.existsSync(file)){
+    console.error('找不到待核对的离线文件：',file)
+    process.exitCode=1
+   }else{
+    const existing=fs.readFileSync(file)
+    if(!html.equals(existing)){
+     console.error('离线文件与源码构建结果不一致，已保留原文件。')
+     console.error('现有文件',sha(existing))
+     console.error('构建结果',sha(html))
+     process.exitCode=1
+    }else console.log('离线文件与源码一致',file,html.length,sha(html))
+   }
+  }else{
+   fs.writeFileSync(file,html)
+   console.log(file,html.length,sha(html))
+  }
+ }
 }

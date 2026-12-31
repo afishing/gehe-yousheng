@@ -3,7 +3,10 @@ button(m,'故事书签',()=>showBookmarks())
 
 function validPoint(point){
  return point && Number.isInteger(point.cp) && point.cp>=0 && point.cp<info.length &&
-        point.d && typeof point.d==='object' && !Array.isArray(point.d)
+        point.d && typeof point.d==='object' && !Array.isArray(point.d) &&
+        (!Object.hasOwn(point.d,'mark') || (Array.isArray(point.d.mark) &&
+         point.d.mark.every(stroke=>Array.isArray(stroke) && stroke.every(pair=>
+          Array.isArray(pair) && pair.length===2 && pair.every(Number.isFinite)))))
 }
 function describe(point){
  return validPoint(point)?'第 '+(point.cp+1)+' 章 · '+info[point.cp][1]:'暂无进度'
